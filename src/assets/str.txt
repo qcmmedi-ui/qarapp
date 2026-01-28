@@ -1,0 +1,51 @@
+src/
+│── components/
+│   ├── VehicleCard.jsx
+│   ├── DiscountBanner.jsx
+│   ├── QRScanner.jsx
+│   ├── ComplaintForm.jsx
+│   ├── FareCalculator.jsx
+│
+│── pages/
+│   ├── Home.jsx
+│   ├── Services.jsx
+│   ├── BookRide.jsx
+│   ├── Membership.jsx
+│   ├── Complaints.jsx
+│   ├── DriverDashboard.jsx
+│
+│── context/
+│   ├── UserContext.jsx
+│   ├── RideContext.jsx
+│
+│── utils/
+│   ├── fareLogic.js
+│   ├── discountLogic.js
+
+
+
+src/
+ ├── components/
+ │   ├── Navbar.jsx
+ │   ├── Login.jsx
+ │   ├── Register.jsx
+ │   ├── ComplaintBox.jsx
+ │   ├── QRScanner.jsx
+ │
+ ├── pages/
+ │   ├── Home.jsx
+ │   ├── BookRide.jsx
+ │   ├── DriverDashboard.jsx
+ │   ├── AdminDashboard.jsx
+ │
+ ├── services/
+ │   ├── authService.js
+ │   ├── rideService.js
+ │   ├── paymentService.js
+ │
+ ├── context/
+ │   ├── AuthContext.jsx
+ │
+ └── App.jsx
+
+
